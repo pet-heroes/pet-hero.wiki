@@ -92,7 +92,7 @@ The following is a good HTML 5 starter template you can use for creating new HTM
 | Typography Light | `rgb(235, 235, 235)` | `#EBEBEB` | 
 | Typography Dark | `rgb(33, 33, 33)` | `#333333` |
 
-![Color Scheme](https://user-images.githubusercontent.com/21190284/36189929-fbfd7352-1109-11e8-9017-d113dc00f295.png)
+[![Color Scheme](https://user-images.githubusercontent.com/21190284/36189929-fbfd7352-1109-11e8-9017-d113dc00f295.png)](https://user-images.githubusercontent.com/21190284/36189929-fbfd7352-1109-11e8-9017-d113dc00f295.png)
 
 ### Typography
 

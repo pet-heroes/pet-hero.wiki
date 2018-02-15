@@ -84,15 +84,15 @@ The following is a good HTML 5 starter template you can use for creating new HTM
 | Name | RGB | HEX |
 | ------ | ----- | ----- |
 | Primary Light | `rgb(237, 245, 234)` | `#EDF5EA` |
-| Primary Dark | `rgb(216, 223, 213)` | `#D8DFD5` |
+| Primary Dark | `rgb(194, 216, 185)` | `#C2D8B9` |
 | Accent Light | `rgb(162, 196, 201)` | `#A2C4C9` |
 | Accent Dark | `rgb(51, 101, 138)` | `#33658A` |
-| Typography Logo Light | `rgb(254, 228, 152)` | `#FEE498` |
-| Typography Logo Dark | `rgb(255, 153, 0)` | `#FF9900` |
+| Logo Light | `rgb(254, 228, 152)` | `#FEE498` |
+| Logo Dark | `rgb(255, 153, 0)` | `#FF9900` |
 | Typography Light | `rgb(235, 235, 235)` | `#EBEBEB` | 
 | Typography Dark | `rgb(33, 33, 33)` | `#333333` |
 
-[![Color Scheme](https://user-images.githubusercontent.com/21190284/36189929-fbfd7352-1109-11e8-9017-d113dc00f295.png)](https://user-images.githubusercontent.com/21190284/36189929-fbfd7352-1109-11e8-9017-d113dc00f295.png)
+[![Color Scheme](https://user-images.githubusercontent.com/21190284/36241919-ecf32cb6-11cd-11e8-8e7b-eedb5164b369.png)](https://user-images.githubusercontent.com/21190284/36241919-ecf32cb6-11cd-11e8-8e7b-eedb5164b369.png)
 
 ### Typography
 

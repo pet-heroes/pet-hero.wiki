@@ -76,6 +76,7 @@ The following is a good HTML 5 starter template you can use for creating new HTM
 
 ### JavaScript
 
+Please refer to the [Airbnb JavaScript Style Guide](https://github.com/airbnb/javascript).
 
 ## Branding
 
